@@ -3,4 +3,4 @@ Code accompanying the paper "A Spatial Duration-Augmented Framework for Drought 
 
 
 **Note:**
-The clean version of the code will be uploaded soon. 
+The current code contains only the BATsclean fitting functions; a full version will be uploaded soon after cleaning. 
