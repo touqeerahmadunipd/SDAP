@@ -1,4 +1,4 @@
-# --- Required packages ---
+# --- Required packages for analysis---
 library(extraDistr)
 library(SCI)
 library(mev)
